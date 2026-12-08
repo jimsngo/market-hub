@@ -26,6 +26,12 @@
             </div>
         </header>
 
+        <!-- ================= LIVE MARKET SESSION ALERT BAR ================= -->
+        <div id="session-alert-banner" style="margin: 12px 0 15px 0; padding: 10px 14px; border-radius: 6px; border: 1px solid #222; background: #0c0c0c; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.8em; letter-spacing: 0.5px;">
+            <span id="session-status-label" style="font-weight: 900;">DETECTING MARKET SESSION...</span>
+            <span id="session-et-clock" style="font-family: monospace; color: #888;">--:--:-- ET</span>
+        </div>
+
         <!-- ================= MACRO MONITOR VIEW ================= -->
         <div id="macro-view">
             <div class="gate-container" style="background:#0c0c0c; border:1px solid #222; border-radius:8px; padding:20px; margin-bottom:15px;">
@@ -44,21 +50,7 @@
                         Awaiting market engine calculation...
                     </h2>
                 </div>
-                
-                <div id="premarket-futures-panel" style="display:none; margin-bottom:15px; padding:12px; background:#111; border:1px solid #ffcc00; border-radius:6px;">
-                    <div style="font-size:0.65em; color:#ffcc00; letter-spacing:1px; font-weight:bold; margin-bottom:10px;">⏰ LIVE PRE-MARKET FUTURES ACTIVE (4:00 AM - 9:30 AM ET)</div>
-                    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap:15px;">
-                        <div style="background:#050505; padding:8px; border-radius:4px; border:2px solid #222;">
-                            <div style="font-size:0.6em; color:#888;">S&P 500 FUTURES (ES=F)</div>
-                            <div id="baro-es-futures" style="font-size:1.1em; font-weight:bold; color:#fff; margin-top:3px;">--</div>
-                        </div>
-                        <div style="background:#050505; padding:8px; border-radius:4px; border:2px solid #222;">
-                            <div style="font-size:0.6em; color:#888;">RUSSELL 2000 FUTURES (RTY=F)</div>
-                            <div id="baro-rty-futures" style="font-size:1.1em; font-weight:bold; color:#fff; margin-top:3px;">--</div>
-                        </div>
-                    </div>
-                </div>
-                
+          
                 <!-- UPGRADED CORE MACRO GRID: Dynamically populates high-fidelity postcards -->
                 <div id="gate1-macro-grid" class="grid" style="margin-bottom: 15px;"></div>
 
